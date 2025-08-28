@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SIA6" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SIA6>
+    <MAIN_OBJECT>
+     <NAME>ZGRN_APP_EXT</NAME>
+     <TYPE>SIA6</TYPE>
+     <DESCRIPTION>APP FOR GRN</DESCRIPTION>
+     <RESPONSIBLE>CB9980000020</RESPONSIBLE>
+     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <MASTER_SYSTEM>MRF</MASTER_SYSTEM>
+     <PACKAGE_REF>
+      <PACKAGE_NAME>ZGRN_APP</PACKAGE_NAME>
+     </PACKAGE_REF>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </MAIN_OBJECT>
+    <APP_ID>ZGRN_APP_EXT</APP_ID>
+    <APP_TYPE>EXT</APP_TYPE>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+    <UI_APP_ID>ZGRN_SCAN_UI5R</UI_APP_ID>
+    <SERVICE>
+     <item>
+      <REL_NAME>ZMM_GRN_HTTP</REL_NAME>
+      <REL_TYPE>HTTP</REL_TYPE>
+      <APP_ID>ZGRN_APP_EXT</APP_ID>
+      <SRVC_NAME>0B3C75BE77AF5C0A6C923E3D4A192C</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <TEXT>CLASS FOR GRN  HTTP</TEXT>
+      <TYPE_TEXT>HTTP Service</TYPE_TEXT>
+     </item>
+     <item>
+      <REL_NAME>ZGRN_SERVICE                       0001</REL_NAME>
+      <REL_TYPE>IWSV</REL_TYPE>
+      <APP_ID>ZGRN_APP_EXT</APP_ID>
+      <SRVC_NAME>6CF69694602EAEACADE348F6D0334A</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZGRN_SCAN_UI5R</UIAD_SRC>
+      <TEXT>ODATA SERVICE FOR GRN</TEXT>
+      <TYPE_TEXT>OData V2</TYPE_TEXT>
+     </item>
+    </SERVICE>
+    <PUBLISH_STATUS>p</PUBLISH_STATUS>
+   </SIA6>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "GRN APP",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GRN APP"
+  },
+  "ui5AppDetails": {
+    "appId": "zgrnscan"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_68D98B7758521CFF962ACFBD6AE676A6277CBADD_TM",
+    "semanticObject": "zgrn_scan",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_68D98B7758521CFF962ACFBD6AE676A6277CBADD_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GRN APP",
+        "subtitle": "Goods Receipt Note"
+      }
+    }
+  ]
+}

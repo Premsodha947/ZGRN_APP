@@ -1,0 +1,9 @@
+@EndUserText.label: 'DEFINATION FOR GRN'
+define service ZGRN_DEFINATION {
+  expose ZGATE_HEADER_CDS        as Header;
+  expose ZGATE_LINE_ITEM_CDS     as Lineitem;
+  expose ZStorageLocation        as StorageLocation_F4;
+  expose ZMM_Consumption_Ite_sum as Consumption_Item;
+  expose zsub_component_1        as subcomponent;
+  expose YBATCH                  as BATCHF4;
+}
